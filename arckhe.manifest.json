@@ -1,0 +1,43 @@
+{
+ "schema": "arckhe/v1",
+ "repo": "arckhe-degraus-2027",
+ "nucleo": "N13",
+ "pilar": "",
+ "camada": "projeto",
+ "ponto_entrada": "",
+ "entry_point_curatorado": false,
+ "capacidades": [
+  "kit",
+  "curso",
+  "guia-trilingue"
+ ],
+ "dependencias": [],
+ "irmaos_recomendados": [
+  "arckhe-33viralhooks",
+  "arckhe-6chapeus",
+  "arckhe-6pilarccb"
+ ],
+ "evidencias": {
+  "capa": true,
+  "favicon": true,
+  "index_raiz": true,
+  "guia_bytes": 54602,
+  "rota_conteudo": "guia/es/index.html",
+  "guia_en": true,
+  "guia_es": true,
+  "testes": true,
+  "codigo": true,
+  "readme_generico": false
+ },
+ "rubrica": {
+  "conteudo": 20,
+  "descoberta": 20,
+  "executabilidade": 20,
+  "navegacao": 20,
+  "conectividade": 0,
+  "total": 80
+ },
+ "origem": "reconciliado-2026-12-23",
+ "fonte_unica": "NUCLEOS.md + _49_nucleos_map.json",
+ "nucleo_titulo": "Educação ARCKHÉ (cursos temáticos avulsos)"
+}
