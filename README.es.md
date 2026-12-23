@@ -1,6 +1,6 @@
 # Degraus 2027: sal del escalón 2
 
-[![Degraus 2027: sal del escalón 2](guia/assets/banner-es.jpg)](https://inematds.github.io/degraus-2027/guia/es/)
+[![Degraus 2027: sal del escalón 2](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ Degraus 2027 es un kit gratis para quienes usan la IA en el chat, copian la resp
 
 ## 📖 Guía de uso
 
-La guía completa incluye una página de presentación y el paso a paso sin comandos. **https://inematds.github.io/degraus-2027/guia/es/**
+La guía completa incluye una página de presentación y el paso a paso sin comandos. **https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/es/**
 
 ## Para empezar sin programar
 
-¿Nunca has abierto Claude Code ni Codex? Empieza con dos lecciones cortas. [Abre la terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/aulas/terminal/) e [instala la herramienta e inicia sesión con tu cuenta](https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/aulas/instalar/). Luego abre Claude Code o Codex en una carpeta tuya y pega lo siguiente.
+¿Nunca has abierto Claude Code ni Codex? Empieza con dos lecciones cortas. [Abre la terminal](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/es/aulas/terminal/) e [instala la herramienta e inicia sesión con tu cuenta](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/es/aulas/instalar/). Luego abre Claude Code o Codex en una carpeta tuya y pega lo siguiente.
 
 ```text
-Lee el repositorio https://github.com/inematds/degraus-2027 (README.es.md, ESCADA.es.md y PLAYBOOK.es.md). Explícame con palabras sencillas los escalones 2, 3, 4 y 5. No instales ni cambies nada hasta que te diga que sí. Luego pregúntame cuáles son las tres tareas que más repito con IA, dime en qué escalón está cada una hoy y ayúdame a elegir una para subir de escalón. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas, crea la carpeta de la tarea y guíame por el playbook un paso a la vez. Espera mi respuesta antes de seguir. Al final de cada escalón, ejecuta subiu.py ver --idioma es y muéstrame si subí, qué falta y el enlace a la lección. Si la tarea implica dinero, clientes, salud, contratos o publicaciones, detente en el escalón 4. No programes, publiques ni pagues nada hasta que te diga que sí.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-degraus-2027 (README.es.md, ESCADA.es.md y PLAYBOOK.es.md). Explícame con palabras sencillas los escalones 2, 3, 4 y 5. No instales ni cambies nada hasta que te diga que sí. Luego pregúntame cuáles son las tres tareas que más repito con IA, dime en qué escalón está cada una hoy y ayúdame a elegir una para subir de escalón. Cuando te diga que sí, descarga el kit en una carpeta mía, ejecuta las pruebas, crea la carpeta de la tarea y guíame por el playbook un paso a la vez. Espera mi respuesta antes de seguir. Al final de cada escalón, ejecuta subiu.py ver --idioma es y muéstrame si subí, qué falta y el enlace a la lección. Si la tarea implica dinero, clientes, salud, contratos o publicaciones, detente en el escalón 4. No programes, publiques ni pagues nada hasta que te diga que sí.
 ```
 
 ## Las tres perspectivas
 
 | Perspectiva | Dónde |
 |---|---|
-| **Roadmap** (qué necesitas entender) | La [guía](https://inematds.github.io/degraus-2027/guia/es/) y la [escalera](ESCADA.es.md), con la lección para subir a cada escalón |
+| **Roadmap** (qué necesitas entender) | La [guía](https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/es/) y la [escalera](ESCADA.es.md), con la lección para subir a cada escalón |
 | **Playbook** (desde cero hasta programar la tarea) | [PLAYBOOK.md](PLAYBOOK.es.md) |
 | **Kit** (listo para usar) | `subiu.py`, el ejemplo y las pruebas de este repositorio |
 
@@ -43,7 +43,7 @@ Necesitas Python 3.8 o posterior y basta con la biblioteca estándar. `subiu.py`
 El kit responde en portugués.
 
 ```bash
-git clone https://github.com/inematds/degraus-2027 && cd degraus-2027
+git clone https://github.com/linnoff88-dev/arckhe-degraus-2027 && cd degraus-2027
 python3 subiu.py escada
 python3 subiu.py ver exemplos/resumo-de-pedidos
 ```
@@ -77,4 +77,4 @@ python3 -m unittest discover -s tests
 
 ---
 
-Abierto y gratis en [INEMA.CLUB](https://inema.club).
+Abierto y gratis en [ARCKHÉ AI](https://arckhe).

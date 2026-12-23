@@ -17,7 +17,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-CURSO = "https://inematds.github.io/do-chat-ao-agente-{}-v72/aulas/{}/"
+CURSO = "https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-{}-v72/aulas/{}/"
 DEGRAUS = {
     1: ("Você faz tudo", "sem IA"),
     2: ("A IA ajuda, você copia e cola", "no chat"),

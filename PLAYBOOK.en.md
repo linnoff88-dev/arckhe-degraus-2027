@@ -37,7 +37,7 @@ minhas-tarefas/resumo-de-pedidos/
 ## Step 1: download and test the kit · ⚙️ script
 
 ```bash
-git clone https://github.com/inematds/degraus-2027 && cd degraus-2027
+git clone https://github.com/linnoff88-dev/arckhe-degraus-2027 && cd degraus-2027
 python3 -m unittest discover -s tests
 ```
 
@@ -202,4 +202,4 @@ After seven different days without corrections, you should see `Degrau 5: A IA f
 
 ## Next steps
 
-Move another task up the steps, one task at a time. For a task queue that runs while you sleep, follow the [Build your own queue](https://inematds.github.io/do-chat-ao-agente-filas-v72/en/aulas/fila-caseira/) lesson.
+Move another task up the steps, one task at a time. For a task queue that runs while you sleep, follow the [Build your own queue](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/aulas/fila-caseira/) lesson.

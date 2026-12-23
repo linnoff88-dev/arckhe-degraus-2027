@@ -23,7 +23,7 @@ Each **task** has its own step. You can have one task at step 5 and another at s
 
 **One correction moves the task down.** It can drop more than one step. If you have to make a correction, the count starts over. The same goes for a failed check.
 
-AL1 through AL5 are the same levels used in other INEMA kits, such as [Saia do chat](https://github.com/inematds/saia-do-chat/blob/main/ESCADA.md).
+AL1 through AL5 are the same levels used in other ARCKHÉ AI kits, such as [Saia do chat](https://github.com/linnoff88-dev/saia-do-chat/blob/main/ESCADA.md).
 
 ## The same number on two ladders
 
@@ -31,16 +31,16 @@ The From chat to agent course also uses “steps,” numbered 1 to 4. In the cou
 
 | Course module | What it teaches | Helps you reach |
 |---|---|---|
-| Course step 1 ([terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/)) | Your folder, your rules, and the agent’s first task | Step **3** and the start of step **4** |
-| Course step 2 ([Jarvis](https://inematds.github.io/do-chat-ao-agente-jarvis-v72/en/)) | An assistant with memory and a routine | Steps **3** and **4** |
-| Course step 3 ([queues](https://inematds.github.io/do-chat-ao-agente-filas-v72/en/)) | A task list, an approval gate, and a next-day check | Steps **4** and **5** |
-| Course step 4 ([social media](https://inematds.github.io/do-chat-ao-agente-redes-v72/en/)) | Scheduling and approval before publishing | Step **4** (publishing is a critical task) |
+| Course step 1 ([terminal](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/)) | Your folder, your rules, and the agent’s first task | Step **3** and the start of step **4** |
+| Course step 2 ([Jarvis](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-jarvis-v72/en/)) | An assistant with memory and a routine | Steps **3** and **4** |
+| Course step 3 ([queues](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/)) | A task list, an approval gate, and a next-day check | Steps **4** and **5** |
+| Course step 4 ([social media](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-redes-v72/en/)) | Scheduling and approval before publishing | Step **4** (publishing is a critical task) |
 
 ## The right lesson for each step
 
 | To reach step | Lesson | Extra exercise |
 |---|---|---|
-| 2 | [Your folder is your context](https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/pasta/) | [Sequence 1, E1 and E2](https://github.com/inematds/jornada-agentes/blob/main/exercicios/en/01-oswork.md) |
-| 3 | [The agent reads first, then makes changes](https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/primeira-tarefa/) | [Sequence 1, E3 and E6](https://github.com/inematds/jornada-agentes/blob/main/exercicios/en/01-oswork.md) |
-| 4 | [AGENTS.md, Skills, and memory you can check](https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/agents-md/) and [Where to put approval gates](https://inematds.github.io/do-chat-ao-agente-filas-v72/en/aulas/portoes/) | [Sequence 3, E5](https://github.com/inematds/jornada-agentes/blob/main/exercicios/en/03-filas.md) |
-| 5 | [Scheduling with an approval gate](https://inematds.github.io/do-chat-ao-agente-redes-v72/en/aulas/agenda-e-portao/) and [The next day](https://inematds.github.io/do-chat-ao-agente-filas-v72/en/aulas/dia-seguinte/) | [Sequence 2, E6](https://github.com/inematds/jornada-agentes/blob/main/exercicios/en/02-jarvis.md) |
+| 2 | [Your folder is your context](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/pasta/) | [Sequence 1, E1 and E2](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/01-oswork.md) |
+| 3 | [The agent reads first, then makes changes](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/primeira-tarefa/) | [Sequence 1, E3 and E6](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/01-oswork.md) |
+| 4 | [AGENTS.md, Skills, and memory you can check](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/agents-md/) and [Where to put approval gates](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/aulas/portoes/) | [Sequence 3, E5](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/03-filas.md) |
+| 5 | [Scheduling with an approval gate](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-redes-v72/en/aulas/agenda-e-portao/) and [The next day](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/aulas/dia-seguinte/) | [Sequence 2, E6](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/en/02-jarvis.md) |

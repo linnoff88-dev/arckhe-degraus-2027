@@ -37,7 +37,7 @@ minhas-tarefas/resumo-de-pedidos/
 ## Paso 1: descarga y prueba el kit · ⚙️ script
 
 ```bash
-git clone https://github.com/inematds/degraus-2027 && cd degraus-2027
+git clone https://github.com/linnoff88-dev/arckhe-degraus-2027 && cd degraus-2027
 python3 -m unittest discover -s tests
 ```
 
@@ -202,4 +202,4 @@ Después de 7 días distintos sin correcciones, verifica que aparezca `Degrau 5:
 
 ## Próximos pasos
 
-Lleva otra tarea al siguiente escalón. Hazlo de una en una. Para ejecutar una lista de tareas mientras duermes, sigue la lección [La cola casera](https://inematds.github.io/do-chat-ao-agente-filas-v72/es/aulas/fila-caseira/).
+Lleva otra tarea al siguiente escalón. Hazlo de una en una. Para ejecutar una lista de tareas mientras duermes, sigue la lección [La cola casera](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/es/aulas/fila-caseira/).

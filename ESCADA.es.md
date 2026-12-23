@@ -23,7 +23,7 @@ El escalón corresponde a la **tarea**, no a la persona. Puedes tener una tarea 
 
 **Si haces una corrección, bajas de escalón.** Si tuviste que corregir algo, el conteo vuelve a empezar. Lo mismo pasa si una ejecución no supera la prueba.
 
-AL1 a AL5 son los mismos niveles que se usan en otros kits de INEMA, como [Saia do chat](https://github.com/inematds/saia-do-chat/blob/main/ESCADA.md).
+AL1 a AL5 son los mismos niveles que se usan en otros kits de ARCKHÉ AI, como [Saia do chat](https://github.com/linnoff88-dev/saia-do-chat/blob/main/ESCADA.md).
 
 ## El mismo número, dos escaleras
 
@@ -31,16 +31,16 @@ El curso Del chat al agente también tiene escalones, del 1 al 4. En el curso, e
 
 | Módulo del curso | Qué enseña | Te ayuda a llegar al escalón |
 |---|---|---|
-| Escalón 1 del curso: [terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/) | carpeta, reglas y primera tarea del agente | **3** y el inicio del **4** |
-| Escalón 2 del curso: [Jarvis](https://inematds.github.io/do-chat-ao-agente-jarvis-v72/es/) | asistente con memoria y una rutina | **3** y **4** |
-| Escalón 3 del curso: [colas](https://inematds.github.io/do-chat-ao-agente-filas-v72/es/) | lista de tareas, paso de aprobación y revisión al día siguiente | **4** y **5** |
-| Escalón 4 del curso: [redes](https://inematds.github.io/do-chat-ao-agente-redes-v72/es/) | programación y aprobación antes de publicar | **4** (publicar es una tarea crítica) |
+| Escalón 1 del curso: [terminal](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/es/) | carpeta, reglas y primera tarea del agente | **3** y el inicio del **4** |
+| Escalón 2 del curso: [Jarvis](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-jarvis-v72/es/) | asistente con memoria y una rutina | **3** y **4** |
+| Escalón 3 del curso: [colas](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/es/) | lista de tareas, paso de aprobación y revisión al día siguiente | **4** y **5** |
+| Escalón 4 del curso: [redes](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-redes-v72/es/) | programación y aprobación antes de publicar | **4** (publicar es una tarea crítica) |
 
 ## La clase para subir a cada escalón
 
 | Escalón al que quieres llegar | Clase | Ejercicio extra |
 |---|---|---|
-| 2 | [La carpeta es el contexto](https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/aulas/pasta/) | [Secuencia 1, E1 y E2](https://github.com/inematds/jornada-agentes/blob/main/exercicios/es/01-oswork.md) |
-| 3 | [Primero el agente lee, luego hace cambios](https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/aulas/primeira-tarefa/) | [Secuencia 1, E3 y E6](https://github.com/inematds/jornada-agentes/blob/main/exercicios/es/01-oswork.md) |
-| 4 | [AGENTS.md, Skills y memoria que puedes revisar](https://inematds.github.io/do-chat-ao-agente-terminal-v72/es/aulas/agents-md/) y [En qué pasos se pide aprobación](https://inematds.github.io/do-chat-ao-agente-filas-v72/es/aulas/portoes/) | [Secuencia 3, E5](https://github.com/inematds/jornada-agentes/blob/main/exercicios/es/03-filas.md) |
-| 5 | [Programación con aprobación](https://inematds.github.io/do-chat-ao-agente-redes-v72/es/aulas/agenda-e-portao/) y [El día siguiente](https://inematds.github.io/do-chat-ao-agente-filas-v72/es/aulas/dia-seguinte/) | [Secuencia 2, E6](https://github.com/inematds/jornada-agentes/blob/main/exercicios/es/02-jarvis.md) |
+| 2 | [La carpeta es el contexto](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/es/aulas/pasta/) | [Secuencia 1, E1 y E2](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/01-oswork.md) |
+| 3 | [Primero el agente lee, luego hace cambios](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/es/aulas/primeira-tarefa/) | [Secuencia 1, E3 y E6](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/01-oswork.md) |
+| 4 | [AGENTS.md, Skills y memoria que puedes revisar](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/es/aulas/agents-md/) y [En qué pasos se pide aprobación](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/es/aulas/portoes/) | [Secuencia 3, E5](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/03-filas.md) |
+| 5 | [Programación con aprobación](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-redes-v72/es/aulas/agenda-e-portao/) y [El día siguiente](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/es/aulas/dia-seguinte/) | [Secuencia 2, E6](https://github.com/linnoff88-dev/jornada-agentes/blob/main/exercicios/es/02-jarvis.md) |

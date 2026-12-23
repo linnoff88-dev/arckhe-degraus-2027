@@ -1,6 +1,6 @@
 # Degraus 2027: move past step 2
 
-[![Degraus 2027: move past step 2](guia/assets/banner-en.jpg)](https://inematds.github.io/degraus-2027/guia/en/)
+[![Degraus 2027: move past step 2](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ Degraus 2027 is a free kit for anyone who uses AI in a chat, copies the answer, 
 
 ## 📖 User guide
 
-Full guide (landing page and walkthrough, without commands) **https://inematds.github.io/degraus-2027/guia/en/**
+Full guide (landing page and walkthrough, without commands) **https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/en/**
 
 ## Get started without coding
 
-Never opened Claude Code or Codex? Start with two short lessons on [opening the terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/terminal/) and [installing the tool and signing in](https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/instalar/). Then open either tool in one of your folders and paste this prompt.
+Never opened Claude Code or Codex? Start with two short lessons on [opening the terminal](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/terminal/) and [installing the tool and signing in](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/instalar/). Then open either tool in one of your folders and paste this prompt.
 
 ```text
-Read the repository at https://github.com/inematds/degraus-2027 (README.en.md, ESCADA.en.md, and PLAYBOOK.en.md). Explain steps 2, 3, 4, and 5 in plain language. Don’t install or change anything until I say yes. Then ask me which three tasks I do most often with AI. Tell me what step each task is at today and help me pick one to move up. Once I say yes, download the kit into one of my folders, run the tests, create the task folder, and guide me through the playbook one step at a time. Wait for me to respond before moving on. At the end of each step, run subiu.py ver --idioma en and show me whether I moved up, what’s left, and the link to the lesson. If the task involves money, a customer, health, a contract, or publishing, stop at step 4. Don’t schedule, publish, or pay for anything until I say yes.
+Read the repository at https://github.com/linnoff88-dev/arckhe-degraus-2027 (README.en.md, ESCADA.en.md, and PLAYBOOK.en.md). Explain steps 2, 3, 4, and 5 in plain language. Don’t install or change anything until I say yes. Then ask me which three tasks I do most often with AI. Tell me what step each task is at today and help me pick one to move up. Once I say yes, download the kit into one of my folders, run the tests, create the task folder, and guide me through the playbook one step at a time. Wait for me to respond before moving on. At the end of each step, run subiu.py ver --idioma en and show me whether I moved up, what’s left, and the link to the lesson. If the task involves money, a customer, health, a contract, or publishing, stop at step 4. Don’t schedule, publish, or pay for anything until I say yes.
 ```
 
 ## Three ways to use it
 
 | View | Where to find it |
 |---|---|
-| **Roadmap** (what to understand) | The [guide](https://inematds.github.io/degraus-2027/guia/en/) and the [step overview](ESCADA.en.md), with a lesson for each move up |
+| **Roadmap** (what to understand) | The [guide](https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/en/) and the [step overview](ESCADA.en.md), with a lesson for each move up |
 | **Playbook** (from scratch to a scheduled task) | [PLAYBOOK.md](PLAYBOOK.en.md) |
 | **Kit** (ready to use) | `subiu.py`, the example, and the tests in this repository |
 
@@ -43,7 +43,7 @@ You need Python 3.8 or later. The kit uses only the standard library. `subiu.py`
 The kit responds in Portuguese.
 
 ```bash
-git clone https://github.com/inematds/degraus-2027 && cd degraus-2027
+git clone https://github.com/linnoff88-dev/arckhe-degraus-2027 && cd degraus-2027
 python3 subiu.py escada
 python3 subiu.py ver exemplos/resumo-de-pedidos
 ```
@@ -77,4 +77,4 @@ python3 -m unittest discover -s tests
 
 ---
 
-Open and free at [INEMA.CLUB](https://inema.club).
+Open and free at [ARCKHÉ AI](https://arckhe).

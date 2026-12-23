@@ -1,6 +1,6 @@
 # Degraus 2027: saia do degrau 2
 
-[![Degraus 2027: saia do degrau 2](guia/assets/banner.jpg)](https://inematds.github.io/degraus-2027/guia/)
+[![Degraus 2027: saia do degrau 2](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,21 +10,21 @@ O Degraus 2027 é um kit grátis para quem usa a IA no chat, copia a resposta, c
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem comandos): **https://inematds.github.io/degraus-2027/guia/**
+Guia completo (landing + passo a passo, sem comandos): **https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/**
 
 ## Para começar sem programar
 
-Nunca abriu o Claude Code ou o Codex? Faça antes duas aulas curtas: [abrir o terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/aulas/terminal/) e [instalar e entrar com a sua conta](https://inematds.github.io/do-chat-ao-agente-terminal-v72/aulas/instalar/). Depois, abra um deles numa pasta sua e cole:
+Nunca abriu o Claude Code ou o Codex? Faça antes duas aulas curtas: [abrir o terminal](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/aulas/terminal/) e [instalar e entrar com a sua conta](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/aulas/instalar/). Depois, abra um deles numa pasta sua e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/degraus-2027 (o README, a ESCADA.md e o PLAYBOOK.md). Me explique em linguagem simples os degraus 2, 3, 4 e 5. Não instale nem mude nada antes do meu sim. Depois me pergunte quais três tarefas eu mais repito com IA, diga em que degrau cada uma está hoje e me ajude a escolher uma para subir. Com o meu sim: baixe o kit numa pasta minha, rode os testes, crie a pasta da tarefa e me guie um passo por vez do playbook, esperando eu responder. No fim de cada degrau, rode o subiu.py ver e me mostre se eu subi, o que falta e o link da aula. Se a tarefa mexe com dinheiro, cliente, saúde, contrato ou publicação, pare no degrau 4. Não agende, publique nem pague nada sem o meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-degraus-2027 (o README, a ESCADA.md e o PLAYBOOK.md). Me explique em linguagem simples os degraus 2, 3, 4 e 5. Não instale nem mude nada antes do meu sim. Depois me pergunte quais três tarefas eu mais repito com IA, diga em que degrau cada uma está hoje e me ajude a escolher uma para subir. Com o meu sim: baixe o kit numa pasta minha, rode os testes, crie a pasta da tarefa e me guie um passo por vez do playbook, esperando eu responder. No fim de cada degrau, rode o subiu.py ver e me mostre se eu subi, o que falta e o link da aula. Se a tarefa mexe com dinheiro, cliente, saúde, contrato ou publicação, pare no degrau 4. Não agende, publique nem pague nada sem o meu sim.
 ```
 
 ## As três visões
 
 | Visão | Onde |
 |---|---|
-| **Roadmap** (o que entender) | o [guia](https://inematds.github.io/degraus-2027/guia/) e a [escada](ESCADA.md), com a aula de cada subida |
+| **Roadmap** (o que entender) | o [guia](https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/) e a [escada](ESCADA.md), com a aula de cada subida |
 | **Playbook** (do zero à tarefa agendada) | [PLAYBOOK.md](PLAYBOOK.md) |
 | **Kit** (pronto para usar) | o `subiu.py`, o exemplo e os testes deste repositório |
 
@@ -41,7 +41,7 @@ Leia o repositório https://github.com/inematds/degraus-2027 (o README, a ESCADA
 Python 3.8+, só a biblioteca padrão. O `subiu.py` não usa IA, internet nem API; a `rotina.py`, do degrau 5, chama o Claude Code ou o Codex da sua assinatura. Testado em Linux com Python 3.12, em 22/12/2026.
 
 ```bash
-git clone https://github.com/inematds/degraus-2027 && cd degraus-2027
+git clone https://github.com/linnoff88-dev/arckhe-degraus-2027 && cd degraus-2027
 python3 subiu.py escada
 python3 subiu.py ver exemplos/resumo-de-pedidos
 ```
@@ -75,4 +75,4 @@ python3 -m unittest discover -s tests
 
 ---
 
-Aberto e grátis no [INEMA.CLUB](https://inema.club).
+Aberto e grátis no [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-degraus-2027).

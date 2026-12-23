@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Degraus 2027 — Go beyond step 2</title>
 <meta name="description" content="Do you still copy and paste the AI’s answers? Take one of your tasks from the chat to running on its own, one step at a time. A test shows you when you’ve moved up.">
 <meta property="og:title" content="Degraus 2027: Go beyond copy and paste">
-<meta property="og:description" content="Take one of your tasks from the chat to having the AI do it on its own. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/degraus-2027/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/degraus-2027/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/degraus-2027/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/degraus-2027/guia/es/">
+<meta property="og:description" content="Take one of your tasks from the chat to having the AI do it on its own. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-degraus-2027/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -304,9 +305,7 @@
   <span class="marca">
     <a class="logo" href="#top">🪜 Degraus 2027</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-degraus-2027" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">The 4 steps</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -422,7 +421,7 @@
 <p class="bom">You ask, copy, and paste.</p>
 <p><b>Exercise:</b> Save the prompt that works best in your chat to a file in the task folder. Now you can reuse it each time.</p>
 <p class="analogia"><b>You've reached this step when:</b> The prompt is saved in the folder, so you can use it without searching your chat history.</p>
-<ul class="chips"><li>Lesson: <a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/pasta/" target="_blank" rel="noopener">The folder gives the AI context</a></li></ul>
+<ul class="chips"><li>Lesson: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/pasta/" target="_blank" rel="noopener">The folder gives the AI context</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -434,7 +433,7 @@
 <p class="bom">The AI does the task in your folder, and you approve the result.</p>
 <p><b>Exercise:</b> Open the AI in the task folder. Ask it to read everything and tell you what it plans to do. Once you give it the go-ahead, have it create the finished file.</p>
 <p class="analogia"><b>You've reached this step when:</b> The AI puts the finished file in the folder without you having to copy or paste anything.</p>
-<ul class="chips"><li>Lesson: <a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/primeira-tarefa/" target="_blank" rel="noopener">The agent reads before making changes</a></li></ul>
+<ul class="chips"><li>Lesson: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/primeira-tarefa/" target="_blank" rel="noopener">The agent reads before making changes</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -446,7 +445,7 @@
 <p class="bom">The AI shows you the evidence. That's all you review.</p>
 <p><b>Exercise:</b> Write three rules you can check. Ask the AI to make a small program that checks the result against the data. Then change a number on purpose and see if the program catches it.</p>
 <p class="analogia"><b>You've reached this step when:</b> Three runs in a row pass the checks without any fixes from you.</p>
-<ul class="chips"><li>Lesson: <a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/agents-md/" target="_blank" rel="noopener">Rules and memory you can verify</a></li><li>Lesson: <a href="https://inematds.github.io/do-chat-ao-agente-filas-v72/en/aulas/portoes/" target="_blank" rel="noopener">Where the checkpoints go</a></li></ul>
+<ul class="chips"><li>Lesson: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/agents-md/" target="_blank" rel="noopener">Rules and memory you can verify</a></li><li>Lesson: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/aulas/portoes/" target="_blank" rel="noopener">Where the checkpoints go</a></li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -458,7 +457,7 @@
 <p class="bom">It runs on schedule and alerts you only if it fails.</p>
 <p><b>Exercise:</b> Schedule the task on your computer. Make it fail on purpose to see whether you get an alert. The kit shows the alert on your computer. Your AI can help you set up alerts on your phone.</p>
 <p class="analogia"><b>You've reached this step when:</b> The task has run on 7 different days without any fixes, you've tested the alert, and the last run happened while you were away.</p>
-<ul class="chips"><li>Lesson: <a href="https://inematds.github.io/do-chat-ao-agente-redes-v72/en/aulas/agenda-e-portao/" target="_blank" rel="noopener">Scheduling with a checkpoint</a></li><li>Lesson: <a href="https://inematds.github.io/do-chat-ao-agente-filas-v72/en/aulas/dia-seguinte/" target="_blank" rel="noopener">The next day</a></li></ul>
+<ul class="chips"><li>Lesson: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-redes-v72/en/aulas/agenda-e-portao/" target="_blank" rel="noopener">Scheduling with a checkpoint</a></li><li>Lesson: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/aulas/dia-seguinte/" target="_blank" rel="noopener">The next day</a></li></ul>
 </div>
 </article>
 </div>
@@ -503,10 +502,10 @@
 <div class="bloco">
 <h3>Course module → step on this ladder</h3>
 <ul class="lista sim">
-<li><div><strong><a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/" target="_blank" rel="noopener">Module 1, terminal</a> → step 3 and the start of step 4</strong><span>The folder, the rules, and the first task.</span></div></li>
-<li><div><strong><a href="https://inematds.github.io/do-chat-ao-agente-jarvis-v72/en/" target="_blank" rel="noopener">Module 2, Jarvis</a> → steps 3 and 4</strong><span>An assistant with memory and a routine.</span></div></li>
-<li><div><strong><a href="https://inematds.github.io/do-chat-ao-agente-filas-v72/en/" target="_blank" rel="noopener">Module 3, queues</a> → steps 4 and 5</strong><span>The task list, your approval, and a check the next day.</span></div></li>
-<li><div><strong><a href="https://inematds.github.io/do-chat-ao-agente-redes-v72/en/" target="_blank" rel="noopener">Module 4, social media</a> → step 4</strong><span>Publishing is a critical task. You can schedule a post, and it still needs your approval.</span></div></li>
+<li><div><strong><a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/" target="_blank" rel="noopener">Module 1, terminal</a> → step 3 and the start of step 4</strong><span>The folder, the rules, and the first task.</span></div></li>
+<li><div><strong><a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-jarvis-v72/en/" target="_blank" rel="noopener">Module 2, Jarvis</a> → steps 3 and 4</strong><span>An assistant with memory and a routine.</span></div></li>
+<li><div><strong><a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/en/" target="_blank" rel="noopener">Module 3, queues</a> → steps 4 and 5</strong><span>The task list, your approval, and a check the next day.</span></div></li>
+<li><div><strong><a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-redes-v72/en/" target="_blank" rel="noopener">Module 4, social media</a> → step 4</strong><span>Publishing is a critical task. You can schedule a post, and it still needs your approval.</span></div></li>
 </ul>
 </div>
 </div>
@@ -565,7 +564,7 @@
 <p class="kicker">In practice</p>
 <h2>To get started, paste this prompt into your AI</h2>
 <ol class="tres">
-<li><p>Open Claude Code or Codex in one of your folders. <b>First time?</b> Start with two short lessons: <a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/terminal/" target="_blank" rel="noopener">open the terminal</a>, the window where you type commands (15 min), and <a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/en/aulas/instalar/" target="_blank" rel="noopener">install and sign in to your account</a> (18 min).</p></li>
+<li><p>Open Claude Code or Codex in one of your folders. <b>First time?</b> Start with two short lessons: <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/terminal/" target="_blank" rel="noopener">open the terminal</a>, the window where you type commands (15 min), and <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-terminal-v72/en/aulas/instalar/" target="_blank" rel="noopener">install and sign in to your account</a> (18 min).</p></li>
 <li><p>Paste the prompt. The AI explains the steps and asks which tasks you do most often.</p></li>
 <li><p>Pick one, say yes, and take it one step at a time. At the end of each step, the AI shows you whether you moved up.</p></li>
 </ol>
@@ -575,13 +574,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/degraus-2027 (README.en.md, ESCADA.en.md, and PLAYBOOK.en.md). Explain steps 2, 3, 4, and 5 in plain language. Wait for me to say yes before installing or changing anything. Then ask me which three tasks I do most often with AI. Tell me what step each task is at today and help me pick one to move up a step. Once I say yes, download the kit into one of my folders, run the tests, and create a folder for the task. Guide me through the playbook one step at a time and wait for my reply after each step. At the end of each step, run subiu.py ver --idioma en. Show me whether I moved up, what I still need to do, and the link to the lesson. If the task involves money, a customer, health, a contract, or publishing, stop at step 4. Wait for me to say yes before scheduling, publishing, or paying for anything.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-degraus-2027 (README.en.md, ESCADA.en.md, and PLAYBOOK.en.md). Explain steps 2, 3, 4, and 5 in plain language. Wait for me to say yes before installing or changing anything. Then ask me which three tasks I do most often with AI. Tell me what step each task is at today and help me pick one to move up a step. Once I say yes, download the kit into one of my folders, run the tests, and create a folder for the task. Guide me through the playbook one step at a time and wait for my reply after each step. At the end of each step, run subiu.py ver --idioma en. Show me whether I moved up, what I still need to do, and the link to the lesson. If the task involves money, a customer, health, a contract, or publishing, stop at step 4. Wait for me to say yes before scheduling, publishing, or paying for anything.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Read about <a href="#jeitos">the 4 steps</a> and open the lesson for your step.</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">Your AI downloads and tests the kit for you. The repository is at <a href="https://github.com/inematds/degraus-2027" target="_blank" rel="noopener">github.com/inematds/degraus-2027</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/inematds/degraus-2027/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/degraus-2027/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">Your AI downloads and tests the kit for you. The repository is at <a href="https://github.com/linnoff88-dev/arckhe-degraus-2027" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-degraus-2027</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/linnoff88-dev/arckhe-degraus-2027/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-degraus-2027/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -605,7 +604,7 @@
 <div class="numero"><b>3 rounds</b><span>in a row, with the right evidence and no corrections, are required to reach step 4.</span></div>
 <div class="numero"><b>7 days</b><span>on separate dates with no corrections, plus a tested alarm, are required to reach step 5.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">The 3 rounds and 7 days are INEMA’s benchmarks. The task can still fail. You’ll find the tests in the kit’s tests folder.</p>
+<p class="sub" style="font-size:.93rem">The 3 rounds and 7 days are ARCKHÉ AI’s benchmarks. The task can still fail. You’ll find the tests in the kit’s tests folder.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -615,25 +614,25 @@
 <details><summary>Do I need to know how to code?</summary><p>No. You choose the task, review the work, and decide. The AI writes the files, runs the programs, and waits for your approval.</p></details>
 <details><summary>Does it cost anything?</summary><p>The kit is free and open to everyone. The AI that does the task uses your Claude or ChatGPT subscription.</p></details>
 <details><summary>I moved up a step and then had to fix something. What now?</summary><p>The task moves down, sometimes by more than one step, and the count starts over. Write down the missing rule and run the task again. That’s how you make it reliable.</p></details>
-<details><summary>Do I need to take the whole course first?</summary><p>No. Each step points you to the lesson that helps you move up. If you want to take the full course, start with the <a href="https://inematds.github.io/do-chat-ao-agente-v72/en/" target="_blank" rel="noopener">Do chat ao agente course overview</a>.</p></details>
+<details><summary>Do I need to take the whole course first?</summary><p>No. Each step points you to the lesson that helps you move up. If you want to take the full course, start with the <a href="https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-v72/en/" target="_blank" rel="noopener">Do chat ao agente course overview</a>.</p></details>
 <details><summary>Does my computer need to stay on at step 5?</summary><p>Yes, when the task is scheduled to run. The schedule runs on the computer where you set it up. If that computer is off, it can’t run the task or notify you.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>Which task would you automate first so you never have to copy and paste again?</h2>
-<p>The Degraus 2027 kit is free to use online at inema.club.</p>
+<p>The Degraus 2027 kit is free to use online at arckhe.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="#jeitos">The 4 steps</a> <span>·</span> <a href="https://github.com/inematds/degraus-2027/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> <span>·</span> <a href="https://github.com/inematds/degraus-2027" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="#jeitos">The 4 steps</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-degraus-2027/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> <span>·</span> <a href="https://github.com/linnoff88-dev/arckhe-degraus-2027" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Degraus 2027 · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/degraus-2027" target="_blank" rel="noopener">GitHub</a>
+    <span>Degraus 2027 · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-degraus-2027" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-degraus-2027" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

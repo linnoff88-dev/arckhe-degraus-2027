@@ -37,7 +37,7 @@ minhas-tarefas/resumo-de-pedidos/
 ## Passo 1: baixe e teste o kit · ⚙️ script
 
 ```bash
-git clone https://github.com/inematds/degraus-2027 && cd degraus-2027
+git clone https://github.com/linnoff88-dev/arckhe-degraus-2027 && cd degraus-2027
 python3 -m unittest discover -s tests
 ```
 
@@ -202,4 +202,4 @@ Conferência, depois de 7 dias diferentes sem correção: `Degrau 5: A IA fazend
 
 ## Próximos passos
 
-Suba outra tarefa, uma por vez. Para uma lista de tarefas que roda enquanto você dorme, siga a aula [A fila caseira](https://inematds.github.io/do-chat-ao-agente-filas-v72/aulas/fila-caseira/).
+Suba outra tarefa, uma por vez. Para uma lista de tarefas que roda enquanto você dorme, siga a aula [A fila caseira](https://linnoff88-dev.github.io/arckhe-degraus-2027/do-chat-ao-agente-filas-v72/aulas/fila-caseira/).
